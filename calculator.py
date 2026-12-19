@@ -9,7 +9,8 @@ def subtract(a, b):
     return a - b
 
 
-def multiply(a, b):
+# DEMO BUG (syntax failure): the colon at the end of the next line is missing.
+def multiply(a, b)
     return a * b
 
 
