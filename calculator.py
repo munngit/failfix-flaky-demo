@@ -10,7 +10,8 @@ def subtract(a, b):
 
 
 def multiply(a, b):
-    return a * b
+    # DEMO BUG (real failure): uses + instead of *. test_multiply will fail every time.
+    return a + b
 
 
 def divide(a, b):
